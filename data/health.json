@@ -1,65 +1,63 @@
 {
-  "checked_at": "2026-12-08T18:16:10.744124Z",
-  "window_start": "2026-12-08T18:00:00Z",
-  "window_end": "2026-12-09T18:00:00Z",
+  "checked_at": "2026-12-09T03:46:40.231399Z",
+  "window_start": "2026-12-09T03:30:00Z",
+  "window_end": "2026-12-10T03:30:00Z",
   "sources": {
     "freeview": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml",
-      "programmes": 10,
-      "sha256": "c65a681514877056e3a62474909b0feda12c35b7497bd1db90e5235c7b538d99"
+      "programmes": 30,
+      "sha256": "aec58103978c64e9b67a44f79402f7856e5c7da7ceeca643efb17457bca2ef82"
     },
     "curated_uk": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/farleyflex/epg-guide/main/epg.xml",
-      "programmes": 147,
+      "programmes": 161,
       "sha256": "a5539b92720e5ee0e9dd35da7172ec7412c49c8e00ab9d9e4a2df059272add26"
     },
     "rytec_uk_basic": {
       "ok": true,
       "url": "http://www.xmltvepg.nl/rytecUK_Basic.xz",
-      "programmes": 21,
+      "programmes": 63,
       "sha256": "fc5fdf72cd2825a059797387120d62632e65c1f6bf89b9489791b75be51d39d8"
     },
     "rytec_uk_sky": {
-      "ok": false,
-      "errors": [
-        "http://www.xmltvepg.nl/rytecUK_SkyLive.xz: parsed but no sports programmes",
-        "http://rytecepg.wanwizard.eu/rytecUK_SkyLive.xz: HTTP Error 403: Forbidden",
-        "http://epg.vuplus-community.net/rytecUK_SkyLive.xz: parsed but no sports programmes"
-      ]
+      "ok": true,
+      "url": "http://www.xmltvepg.nl/rytecUK_SkyLive.xz",
+      "programmes": 1,
+      "sha256": "dc81fe4971850e735c9829f7bd4f3bc9925a094526526a4e95bfc05b8ed399b2"
     },
     "rytec_uk_sport": {
       "ok": true,
       "url": "http://www.xmltvepg.nl/rytecUK_SportMovies.xz",
-      "programmes": 560,
+      "programmes": 574,
       "sha256": "176ebcd345c56b2060ae9a0fda889019997ef6b6144881cc0c3c7366f08731cb"
     },
     "publish": {
       "ok": true,
-      "events": 731,
-      "channels": 63
+      "events": 780,
+      "channels": 74
     }
   },
-  "channel_count": 63,
+  "channel_count": 74,
   "sport_counts": {
     "baseball": 26,
-    "boxing": 1,
-    "cricket": 38,
+    "boxing": 3,
+    "cricket": 31,
     "darts": 2,
-    "f1": 12,
+    "f1": 11,
     "f2": 2,
-    "football": 139,
-    "golf": 63,
-    "ice hockey": 25,
-    "motorsport": 3,
-    "nba": 33,
-    "nfl": 58,
-    "other": 293,
-    "rugby": 9,
-    "snooker": 1,
-    "tennis": 19,
-    "ufc": 2,
-    "wrestling": 5
+    "football": 150,
+    "golf": 57,
+    "ice hockey": 29,
+    "motorsport": 2,
+    "nba": 36,
+    "nfl": 63,
+    "other": 316,
+    "rugby": 21,
+    "snooker": 2,
+    "tennis": 18,
+    "ufc": 4,
+    "wrestling": 7
   }
 }
