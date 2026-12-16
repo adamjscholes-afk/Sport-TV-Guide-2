@@ -1,24 +1,24 @@
 {
-  "checked_at": "2026-12-16T05:55:00.416258Z",
-  "window_start": "2026-12-16T05:30:00Z",
-  "window_end": "2026-12-17T05:30:00Z",
+  "checked_at": "2026-12-16T17:09:48.069976Z",
+  "window_start": "2026-12-16T17:00:00Z",
+  "window_end": "2026-12-17T17:00:00Z",
   "sources": {
     "freeview": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml",
-      "programmes": 13,
-      "sha256": "f153ba7c411708c3e359a78cac55e5fa10806a15b8ce4e5fe1d9f4ceaf6a8b47"
+      "programmes": 17,
+      "sha256": "a8e47a7360b33ae9d4a9fc17c3b34abccefef82a6ac732dae1b611bdb3ecd78c"
     },
     "curated_uk": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/farleyflex/epg-guide/main/epg.xml",
-      "programmes": 581,
-      "sha256": "b47e033f959f535c8747a6f018e1cd7cad70c94c237bc30d846069d6b170f86b"
+      "programmes": 602,
+      "sha256": "440f800f0d2fc1d5b8b5bf0507ba845d21bb5cd7f9933ba108bf2124d76d0fab"
     },
     "rytec_uk_basic": {
       "ok": true,
       "url": "http://www.xmltvepg.nl/rytecUK_Basic.xz",
-      "programmes": 19,
+      "programmes": 24,
       "sha256": "31ee890070ad3c94f3dbfbd114de443f00d7283456ade810ec551681e9bae0cd"
     },
     "rytec_uk_sky": {
@@ -32,34 +32,34 @@
     "rytec_uk_sport": {
       "ok": true,
       "url": "http://www.xmltvepg.nl/rytecUK_SportMovies.xz",
-      "programmes": 554,
+      "programmes": 544,
       "sha256": "e627ba1d86fd453b0492ccd7d5b135e97078049333307b74ca08fc93fad33aed"
     },
     "publish": {
       "ok": true,
-      "events": 1134,
-      "channels": 67
+      "events": 1154,
+      "channels": 70
     }
   },
-  "channel_count": 67,
+  "channel_count": 70,
   "sport_counts": {
-    "baseball": 24,
+    "baseball": 26,
     "boxing": 2,
-    "cricket": 70,
-    "cycling": 2,
-    "darts": 42,
-    "f1": 3,
-    "football": 141,
-    "golf": 58,
+    "cricket": 90,
+    "cycling": 6,
+    "darts": 45,
+    "f1": 6,
+    "football": 150,
+    "golf": 60,
     "horse racing": 2,
-    "ice hockey": 30,
-    "motorsport": 11,
-    "nba": 41,
-    "nfl": 92,
-    "other": 531,
-    "rugby": 7,
+    "ice hockey": 25,
+    "motorsport": 8,
+    "nba": 44,
+    "nfl": 79,
+    "other": 522,
+    "rugby": 8,
     "snooker": 17,
-    "tennis": 55,
-    "wrestling": 6
+    "tennis": 57,
+    "wrestling": 7
   }
 }
