@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-19T21:13:47.073800Z",
-  "window_start": "2026-12-19T21:00:00Z",
-  "window_end": "2026-12-20T21:00:00Z",
+  "checked_at": "2026-12-19T23:52:01.432735Z",
+  "window_start": "2026-12-19T23:30:00Z",
+  "window_end": "2026-12-20T23:30:00Z",
   "sources": {
     "freeview": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml",
-      "programmes": 48,
+      "programmes": 49,
       "sha256": "cccfafb99701b9fc62b90d453d6a789b06425161e0ee03b259584d0ef223bd74"
     },
     "curated_uk": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/farleyflex/epg-guide/main/epg.xml",
-      "programmes": 586,
+      "programmes": 559,
       "sha256": "bf881305eca336849f8ab27f7424cde433d229c4d7a3a5bf94612ffa03127948"
     },
     "rytec_uk_basic": {
@@ -30,34 +30,34 @@
     "rytec_uk_sport": {
       "ok": true,
       "url": "http://www.xmltvepg.nl/rytecUK_SportMovies.xz",
-      "programmes": 484,
+      "programmes": 475,
       "sha256": "3b76d125077bf1c592b170d155243e555c8ec36056e57b365b8090f38dfe355b"
     },
     "publish": {
       "ok": true,
-      "events": 1107,
-      "channels": 108
+      "events": 1070,
+      "channels": 112
     }
   },
-  "channel_count": 108,
+  "channel_count": 112,
   "sport_counts": {
-    "baseball": 38,
-    "cricket": 57,
-    "cycling": 4,
-    "darts": 49,
+    "baseball": 37,
+    "cricket": 62,
+    "cycling": 2,
+    "darts": 45,
     "f1": 3,
     "football": 122,
-    "golf": 71,
-    "horse racing": 4,
-    "ice hockey": 22,
-    "motorsport": 6,
-    "nba": 46,
-    "nfl": 87,
-    "other": 507,
-    "rugby": 18,
-    "snooker": 6,
+    "golf": 68,
+    "horse racing": 3,
+    "ice hockey": 28,
+    "motorsport": 8,
+    "nba": 44,
+    "nfl": 93,
+    "other": 472,
+    "rugby": 13,
+    "snooker": 4,
     "tennis": 46,
-    "ufc": 16,
+    "ufc": 15,
     "wrestling": 5
   }
 }
