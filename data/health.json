@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-12-23T05:56:24.174107Z",
-  "window_start": "2026-12-23T05:30:00Z",
-  "window_end": "2026-12-24T05:30:00Z",
+  "checked_at": "2026-12-23T13:42:26.957356Z",
+  "window_start": "2026-12-23T13:30:00Z",
+  "window_end": "2026-12-24T13:30:00Z",
   "sources": {
     "freeview": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml",
-      "programmes": 2,
-      "sha256": "ecd820dc428af3f97e3be716e06756ef07c40392d63e4fcfac06e3c4acecab16"
+      "programmes": 3,
+      "sha256": "c2e4a8d0c5fab2d7e6274fe3c9d01ffb9235a5d1890b9c1a9d1bf0ada8ed26c7"
     },
     "curated_uk": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/farleyflex/epg-guide/main/epg.xml",
-      "programmes": 620,
-      "sha256": "c60d4dc5b1414a6461676e26f02f43d03e30e9580af01438294c2c87e87062fa"
+      "programmes": 630,
+      "sha256": "bb23f7364bdee4e5a9bdf920f1746d4536e2815f2accf1af2435253043aca9e5"
     },
     "rytec_uk_basic": {
       "ok": true,
@@ -30,34 +30,35 @@
     "rytec_uk_sport": {
       "ok": true,
       "url": "http://www.xmltvepg.nl/rytecUK_SportMovies.xz",
-      "programmes": 612,
+      "programmes": 610,
       "sha256": "d26fefec1b73f305b1af30d015f5084877ecfc8737b0cd9beebc78061d5f01eb"
     },
     "publish": {
       "ok": true,
-      "events": 1219,
+      "events": 1226,
       "channels": 70
     }
   },
   "channel_count": 70,
   "sport_counts": {
-    "baseball": 34,
-    "boxing": 8,
-    "cricket": 64,
-    "cycling": 6,
-    "darts": 46,
-    "f1": 5,
-    "football": 238,
-    "golf": 58,
+    "baseball": 29,
+    "boxing": 10,
+    "cricket": 77,
+    "cycling": 4,
+    "darts": 47,
+    "f1": 26,
+    "football": 226,
+    "golf": 61,
     "horse racing": 3,
-    "ice hockey": 30,
-    "nba": 38,
-    "nfl": 85,
-    "other": 512,
-    "rugby": 28,
+    "ice hockey": 25,
+    "motorsport": 1,
+    "nba": 37,
+    "nfl": 84,
+    "other": 506,
+    "rugby": 26,
     "snooker": 2,
-    "tennis": 47,
-    "ufc": 14,
-    "wrestling": 1
+    "tennis": 49,
+    "ufc": 11,
+    "wrestling": 2
   }
 }
