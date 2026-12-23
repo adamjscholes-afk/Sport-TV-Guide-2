@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-23T13:42:26.957356Z",
-  "window_start": "2026-12-23T13:30:00Z",
-  "window_end": "2026-12-24T13:30:00Z",
+  "checked_at": "2026-12-23T20:39:14.412032Z",
+  "window_start": "2026-12-23T20:30:00Z",
+  "window_end": "2026-12-24T20:30:00Z",
   "sources": {
     "freeview": {
       "ok": true,
@@ -12,50 +12,50 @@
     "curated_uk": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/farleyflex/epg-guide/main/epg.xml",
-      "programmes": 630,
+      "programmes": 640,
       "sha256": "bb23f7364bdee4e5a9bdf920f1746d4536e2815f2accf1af2435253043aca9e5"
     },
     "rytec_uk_basic": {
       "ok": true,
       "url": "http://www.xmltvepg.nl/rytecUK_Basic.xz",
-      "programmes": 29,
+      "programmes": 31,
       "sha256": "b11ade4d73c6169d988f896ad1d2e867ceecaf0edad379bcd1b0f8c4ab35c715"
     },
     "rytec_uk_sky": {
       "ok": true,
       "url": "http://www.xmltvepg.nl/rytecUK_SkyLive.xz",
-      "programmes": 2,
+      "programmes": 1,
       "sha256": "2e55dabbe2f8e9f21c18b504c31618872eea482187b559c5fa6e0aeddfff9cf9"
     },
     "rytec_uk_sport": {
       "ok": true,
       "url": "http://www.xmltvepg.nl/rytecUK_SportMovies.xz",
-      "programmes": 610,
+      "programmes": 586,
       "sha256": "d26fefec1b73f305b1af30d015f5084877ecfc8737b0cd9beebc78061d5f01eb"
     },
     "publish": {
       "ok": true,
-      "events": 1226,
-      "channels": 70
+      "events": 1214,
+      "channels": 68
     }
   },
-  "channel_count": 70,
+  "channel_count": 68,
   "sport_counts": {
-    "baseball": 29,
-    "boxing": 10,
-    "cricket": 77,
-    "cycling": 4,
-    "darts": 47,
-    "f1": 26,
-    "football": 226,
-    "golf": 61,
+    "baseball": 28,
+    "boxing": 14,
+    "cricket": 60,
+    "cycling": 2,
+    "darts": 43,
+    "f1": 45,
+    "football": 179,
+    "golf": 56,
     "horse racing": 3,
-    "ice hockey": 25,
-    "motorsport": 1,
-    "nba": 37,
-    "nfl": 84,
-    "other": 506,
-    "rugby": 26,
+    "ice hockey": 24,
+    "motorsport": 3,
+    "nba": 47,
+    "nfl": 88,
+    "other": 533,
+    "rugby": 25,
     "snooker": 2,
     "tennis": 49,
     "ufc": 11,
