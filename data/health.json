@@ -1,24 +1,24 @@
 {
-  "checked_at": "2027-01-02T06:02:51.836205Z",
-  "window_start": "2027-01-02T06:00:00Z",
-  "window_end": "2027-01-03T06:00:00Z",
+  "checked_at": "2027-01-02T13:37:29.409234Z",
+  "window_start": "2027-01-02T13:30:00Z",
+  "window_end": "2027-01-03T13:30:00Z",
   "sources": {
     "freeview": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml",
-      "programmes": 35,
-      "sha256": "3e045fcc93812d417ede035c8883611e81e77e95a8c4549cbe1c9b8af6ed747f"
+      "programmes": 16,
+      "sha256": "ab176be8e4236ac275eb07222d7ea2a382c8ece03d5f269ad813f1bdee92e4a6"
     },
     "curated_uk": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/farleyflex/epg-guide/main/epg.xml",
-      "programmes": 562,
-      "sha256": "1291565fd94980cec55117f68ae3f4e0471e9ea70cf8c45e2e799bd196a4becf"
+      "programmes": 515,
+      "sha256": "14f9f6e9c67b45d4e61428a0935ff75ac1782223c77c47bfc8940251f1ba7943"
     },
     "rytec_uk_basic": {
       "ok": true,
-      "url": "http://epg.vuplus-community.net/rytecUK_Basic.xz",
-      "programmes": 47,
+      "url": "http://www.xmltvepg.nl/rytecUK_Basic.xz",
+      "programmes": 27,
       "sha256": "df956b90abb1086931347b3ce4c9554fd22377fec79cf263f0a7d059e87d39f0"
     },
     "rytec_uk_sky": {
@@ -35,30 +35,28 @@
     },
     "publish": {
       "ok": true,
-      "events": 1018,
-      "channels": 87
+      "events": 986,
+      "channels": 81
     }
   },
-  "channel_count": 87,
+  "channel_count": 81,
   "sport_counts": {
     "baseball": 18,
-    "cricket": 49,
-    "cycling": 2,
-    "darts": 56,
-    "f1": 23,
-    "f2": 2,
-    "football": 118,
-    "golf": 19,
+    "cricket": 39,
+    "darts": 71,
+    "f1": 13,
+    "football": 111,
+    "golf": 22,
     "horse racing": 3,
-    "ice hockey": 18,
-    "motorsport": 5,
-    "nba": 59,
-    "nfl": 88,
-    "other": 448,
-    "rugby": 36,
+    "ice hockey": 24,
+    "motorsport": 8,
+    "nba": 64,
+    "nfl": 85,
+    "other": 426,
+    "rugby": 40,
     "snooker": 2,
-    "tennis": 45,
-    "ufc": 13,
-    "wrestling": 14
+    "tennis": 43,
+    "ufc": 10,
+    "wrestling": 7
   }
 }
